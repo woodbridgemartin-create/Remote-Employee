@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,13 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Recruitment architecture
+
+- Keep public content in distinct TanStack leaf routes with shared shell and semantic global tokens, so navigation and metadata stay consistent.
+- Keep recruitment pricing and validation rules in a browser-safe shared module, so forms and future server validation use the same business contract.
+- Until the external company-owned backend is connected, disable account/submission actions and show an explicit unsent state; never simulate successful storage.
+- Future candidate attributes belong in an owner-private profiles table linked to auth.users; privileged roles belong in a separate user_roles table, preventing candidate privilege escalation.
+- Future private CV access must use owner/admin RLS and short-lived signed URLs, and admin screening records must live separately from candidate-editable profiles.

@@ -10,33 +10,284 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as CandidateScreeningRouteImport } from './routes/candidate-screening'
+import { Route as CandidateTermsRouteImport } from './routes/candidate-terms'
+import { Route as ClientTermsRouteImport } from './routes/client-terms'
+import { Route as ComplaintsRouteImport } from './routes/complaints'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CookiePolicyRouteImport } from './routes/cookie-policy'
+import { Route as DataProtectionRouteImport } from './routes/data-protection'
+import { Route as EqualOpportunitiesRouteImport } from './routes/equal-opportunities'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as ForBusinessesRouteImport } from './routes/for-businesses'
+import { Route as ForVirtualAssistantsRouteImport } from './routes/for-virtual-assistants'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CandidateScreeningRoute = CandidateScreeningRouteImport.update({
+  id: '/candidate-screening',
+  path: '/candidate-screening',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CandidateTermsRoute = CandidateTermsRouteImport.update({
+  id: '/candidate-terms',
+  path: '/candidate-terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClientTermsRoute = ClientTermsRouteImport.update({
+  id: '/client-terms',
+  path: '/client-terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ComplaintsRoute = ComplaintsRouteImport.update({
+  id: '/complaints',
+  path: '/complaints',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CookiePolicyRoute = CookiePolicyRouteImport.update({
+  id: '/cookie-policy',
+  path: '/cookie-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DataProtectionRoute = DataProtectionRouteImport.update({
+  id: '/data-protection',
+  path: '/data-protection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EqualOpportunitiesRoute = EqualOpportunitiesRouteImport.update({
+  id: '/equal-opportunities',
+  path: '/equal-opportunities',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForBusinessesRoute = ForBusinessesRouteImport.update({
+  id: '/for-businesses',
+  path: '/for-businesses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForVirtualAssistantsRoute = ForVirtualAssistantsRouteImport.update({
+  id: '/for-virtual-assistants',
+  path: '/for-virtual-assistants',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
+  id: '/terms-and-conditions',
+  path: '/terms-and-conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/auth': typeof AuthRoute
+  '/candidate-screening': typeof CandidateScreeningRoute
+  '/candidate-terms': typeof CandidateTermsRoute
+  '/client-terms': typeof ClientTermsRoute
+  '/complaints': typeof ComplaintsRoute
+  '/contact': typeof ContactRoute
+  '/cookie-policy': typeof CookiePolicyRoute
+  '/data-protection': typeof DataProtectionRoute
+  '/equal-opportunities': typeof EqualOpportunitiesRoute
+  '/faq': typeof FaqRoute
+  '/for-businesses': typeof ForBusinessesRoute
+  '/for-virtual-assistants': typeof ForVirtualAssistantsRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/register': typeof RegisterRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/auth': typeof AuthRoute
+  '/candidate-screening': typeof CandidateScreeningRoute
+  '/candidate-terms': typeof CandidateTermsRoute
+  '/client-terms': typeof ClientTermsRoute
+  '/complaints': typeof ComplaintsRoute
+  '/contact': typeof ContactRoute
+  '/cookie-policy': typeof CookiePolicyRoute
+  '/data-protection': typeof DataProtectionRoute
+  '/equal-opportunities': typeof EqualOpportunitiesRoute
+  '/faq': typeof FaqRoute
+  '/for-businesses': typeof ForBusinessesRoute
+  '/for-virtual-assistants': typeof ForVirtualAssistantsRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/register': typeof RegisterRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/auth': typeof AuthRoute
+  '/candidate-screening': typeof CandidateScreeningRoute
+  '/candidate-terms': typeof CandidateTermsRoute
+  '/client-terms': typeof ClientTermsRoute
+  '/complaints': typeof ComplaintsRoute
+  '/contact': typeof ContactRoute
+  '/cookie-policy': typeof CookiePolicyRoute
+  '/data-protection': typeof DataProtectionRoute
+  '/equal-opportunities': typeof EqualOpportunitiesRoute
+  '/faq': typeof FaqRoute
+  '/for-businesses': typeof ForBusinessesRoute
+  '/for-virtual-assistants': typeof ForVirtualAssistantsRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/register': typeof RegisterRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/auth'
+    | '/candidate-screening'
+    | '/candidate-terms'
+    | '/client-terms'
+    | '/complaints'
+    | '/contact'
+    | '/cookie-policy'
+    | '/data-protection'
+    | '/equal-opportunities'
+    | '/faq'
+    | '/for-businesses'
+    | '/for-virtual-assistants'
+    | '/how-it-works'
+    | '/privacy-policy'
+    | '/register'
+    | '/reset-password'
+    | '/terms-and-conditions'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/auth'
+    | '/candidate-screening'
+    | '/candidate-terms'
+    | '/client-terms'
+    | '/complaints'
+    | '/contact'
+    | '/cookie-policy'
+    | '/data-protection'
+    | '/equal-opportunities'
+    | '/faq'
+    | '/for-businesses'
+    | '/for-virtual-assistants'
+    | '/how-it-works'
+    | '/privacy-policy'
+    | '/register'
+    | '/reset-password'
+    | '/terms-and-conditions'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/auth'
+    | '/candidate-screening'
+    | '/candidate-terms'
+    | '/client-terms'
+    | '/complaints'
+    | '/contact'
+    | '/cookie-policy'
+    | '/data-protection'
+    | '/equal-opportunities'
+    | '/faq'
+    | '/for-businesses'
+    | '/for-virtual-assistants'
+    | '/how-it-works'
+    | '/privacy-policy'
+    | '/register'
+    | '/reset-password'
+    | '/terms-and-conditions'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRoute
+  AuthRoute: typeof AuthRoute
+  CandidateScreeningRoute: typeof CandidateScreeningRoute
+  CandidateTermsRoute: typeof CandidateTermsRoute
+  ClientTermsRoute: typeof ClientTermsRoute
+  ComplaintsRoute: typeof ComplaintsRoute
+  ContactRoute: typeof ContactRoute
+  CookiePolicyRoute: typeof CookiePolicyRoute
+  DataProtectionRoute: typeof DataProtectionRoute
+  EqualOpportunitiesRoute: typeof EqualOpportunitiesRoute
+  FaqRoute: typeof FaqRoute
+  ForBusinessesRoute: typeof ForBusinessesRoute
+  ForVirtualAssistantsRoute: typeof ForVirtualAssistantsRoute
+  HowItWorksRoute: typeof HowItWorksRoute
+  PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  RegisterRoute: typeof RegisterRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
+  TermsAndConditionsRoute: typeof TermsAndConditionsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +299,163 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/candidate-screening': {
+      id: '/candidate-screening'
+      path: '/candidate-screening'
+      fullPath: '/candidate-screening'
+      preLoaderRoute: typeof CandidateScreeningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/candidate-terms': {
+      id: '/candidate-terms'
+      path: '/candidate-terms'
+      fullPath: '/candidate-terms'
+      preLoaderRoute: typeof CandidateTermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/client-terms': {
+      id: '/client-terms'
+      path: '/client-terms'
+      fullPath: '/client-terms'
+      preLoaderRoute: typeof ClientTermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/complaints': {
+      id: '/complaints'
+      path: '/complaints'
+      fullPath: '/complaints'
+      preLoaderRoute: typeof ComplaintsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cookie-policy': {
+      id: '/cookie-policy'
+      path: '/cookie-policy'
+      fullPath: '/cookie-policy'
+      preLoaderRoute: typeof CookiePolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/data-protection': {
+      id: '/data-protection'
+      path: '/data-protection'
+      fullPath: '/data-protection'
+      preLoaderRoute: typeof DataProtectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/equal-opportunities': {
+      id: '/equal-opportunities'
+      path: '/equal-opportunities'
+      fullPath: '/equal-opportunities'
+      preLoaderRoute: typeof EqualOpportunitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-businesses': {
+      id: '/for-businesses'
+      path: '/for-businesses'
+      fullPath: '/for-businesses'
+      preLoaderRoute: typeof ForBusinessesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-virtual-assistants': {
+      id: '/for-virtual-assistants'
+      path: '/for-virtual-assistants'
+      fullPath: '/for-virtual-assistants'
+      preLoaderRoute: typeof ForVirtualAssistantsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-and-conditions': {
+      id: '/terms-and-conditions'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof TermsAndConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AdminRoute: AdminRoute,
+  AuthRoute: AuthRoute,
+  CandidateScreeningRoute: CandidateScreeningRoute,
+  CandidateTermsRoute: CandidateTermsRoute,
+  ClientTermsRoute: ClientTermsRoute,
+  ComplaintsRoute: ComplaintsRoute,
+  ContactRoute: ContactRoute,
+  CookiePolicyRoute: CookiePolicyRoute,
+  DataProtectionRoute: DataProtectionRoute,
+  EqualOpportunitiesRoute: EqualOpportunitiesRoute,
+  FaqRoute: FaqRoute,
+  ForBusinessesRoute: ForBusinessesRoute,
+  ForVirtualAssistantsRoute: ForVirtualAssistantsRoute,
+  HowItWorksRoute: HowItWorksRoute,
+  PrivacyPolicyRoute: PrivacyPolicyRoute,
+  RegisterRoute: RegisterRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
+  TermsAndConditionsRoute: TermsAndConditionsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
