@@ -11,7 +11,9 @@ import {
   Handshake,
   Headphones,
   ClipboardList,
-  Megaphone,
+  ShoppingBag,
+  BriefcaseBusiness,
+  Settings2,
   Calculator,
   MapPin,
   ShieldCheck,
@@ -19,7 +21,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { faqs } from "@/lib/recruitment";
 import { FinalCTA } from "./site-shell";
-import city from "@/assets/philippines-city.asset.json";
+import workspace from "@/assets/professional-workspace.asset.json";
+import collaboration from "@/assets/professional-collaboration.asset.json";
 export function PageIntro({
   eyebrow,
   title,
@@ -67,24 +70,34 @@ export function FAQList({ limit }: { limit?: number }) {
 }
 const roles = [
   {
-    name: "Virtual assistance",
-    copy: "Inbox, calendar and day-to-day support. More space to focus.",
+    name: "Administration & virtual assistance",
+    copy: "Inbox and diary management, data entry, document preparation and general administration.",
     icon: ClipboardList,
   },
   {
     name: "Customer support",
-    copy: "Thoughtful, reliable support that puts your customers first.",
+    copy: "Email enquiries, live chat, order support and day-to-day customer communication.",
     icon: Headphones,
   },
   {
-    name: "Marketing & social",
-    copy: "Content, campaigns and social media that keep you moving.",
-    icon: Megaphone,
+    name: "Sales administration",
+    copy: "CRM management, pipeline updates, quotations and follow-up administration.",
+    icon: BriefcaseBusiness,
   },
   {
-    name: "Bookkeeping support",
-    copy: "Organised records and practical support for your finances.",
+    name: "E-commerce support",
+    copy: "Product administration, order processing, marketplace support and customer service.",
+    icon: ShoppingBag,
+  },
+  {
+    name: "Bookkeeping administration",
+    copy: "Invoice administration, financial data entry and routine accounts support.",
     icon: Calculator,
+  },
+  {
+    name: "Operations support",
+    copy: "Process documentation, reporting and practical business administration.",
+    icon: Settings2,
   },
 ];
 const steps = [
@@ -102,7 +115,7 @@ export function Roles() {
       {roles.map((r) => (
         <Link to="/for-businesses" key={r.name} className="role-card">
           <div className="role-icon">
-            <r.icon className="size-21" size={21} strokeWidth={1.5} />
+            <r.icon className="size-5" size={21} strokeWidth={1.5} />
           </div>
           <h3 className="flex items-center justify-between gap-2">
             {r.name}
@@ -142,8 +155,8 @@ export function PricingBand() {
             One simple fee.
           </h2>
           <p>
-            No complicated contracts for ongoing staffing. No monthly recruitment subscriptions.
-            Just the right introduction.
+            No upfront recruitment enquiry fee. No monthly recruitment subscription. Candidates
+            never pay to register or find work.
           </p>
         </div>
         <div>
@@ -169,11 +182,11 @@ export function PricingBand() {
             </Link>
           </Button>
           <p className="mt-4 text-xs">
-            Payable when a placement is agreed under our{" "}
+            Payment timing and the fee trigger will be agreed in the final{" "}
             <Link to="/client-terms" className="underline">
               client terms
             </Link>
-            . You engage and pay the candidate directly.
+            . You agree working arrangements and pay the candidate directly.
           </p>
         </div>
       </div>
@@ -183,35 +196,41 @@ export function PricingBand() {
 export function HomePage() {
   return (
     <>
-      <section className="hero">
+      <section className="hero professional-hero">
+        <img
+          src={collaboration.url}
+          alt="Professionals collaborating around laptops in a contemporary workspace"
+          className="hero-background"
+          fetchPriority="high"
+        />
         <div className="site-width">
           <div className="hero-badge">
-            <span className="status-dot" /> UK businesses. Filipino talent. A better connection.
+            <span className="status-dot" /> Based in South Wales. Connecting businesses across the
+            UK.
           </div>
           <h1 className="hero-title">
-            The right <span>remote talent.</span>
-            <br />
-            Without the headache.
+            Find the right <span>remote support</span> for your business.
           </h1>
           <p className="hero-copy">
-            Great people are closer than you think. We connect UK businesses with experienced remote
-            professionals in the Philippines — sourced, screened and ready to meet you.
+            Connect with experienced remote professionals based in the Philippines. We source and
+            introduce suitable candidates for part-time and full-time roles, helping UK businesses
+            find the support they need.
           </p>
           <div className="hero-actions">
             <Button asChild className="h-12 px-6">
               <Link to="/for-businesses">
-                Find your remote employee <ArrowUpRight />
+                Find remote support <ArrowUpRight />
               </Link>
             </Button>
             <Button asChild variant="outline" className="h-12 px-6">
-              <Link to="/for-virtual-assistants">
-                I’m a virtual assistant <ArrowRight />
+              <Link to="/register">
+                Register as a candidate <ArrowRight />
               </Link>
             </Button>
           </div>
           <p className="hero-note">
             <Check className="size-3 text-primary" /> One-off £299 placement fee. No monthly fees.
-            No surprises.
+            Candidates register for free.
           </p>
           <div className="hero-proof">
             <div className="proof-item">
@@ -234,10 +253,7 @@ export function HomePage() {
           <div className="section-heading">
             <div>
               <span className="eyebrow">Make room for what matters</span>
-              <h2>
-                A helping hand.
-                <br />A stronger business.
-              </h2>
+              <h2>Practical support for your everyday workload.</h2>
             </div>
             <p className="section-copy">
               From everyday admin to customer care, find the support you need to do more of what you
@@ -245,6 +261,10 @@ export function HomePage() {
             </p>
           </div>
           <Roles />
+          <p className="section-copy mt-6">
+            Request part-time, full-time or flexible weekly hours. Availability depends on candidate
+            experience and suitability for your role.
+          </p>
         </div>
       </section>
       <section className="section section-soft">
@@ -252,7 +272,7 @@ export function HomePage() {
           <div className="section-heading">
             <div>
               <span className="eyebrow">Recruitment, without the runaround</span>
-              <h2>From “we need help” to “welcome aboard”.</h2>
+              <h2>A clear path from requirements to introductions.</h2>
             </div>
             <Button asChild variant="link" className="p-0">
               <Link to="/how-it-works">
@@ -263,30 +283,28 @@ export function HomePage() {
           <Steps />
         </div>
       </section>
+      <LocalSupport />
       <PricingBand />
       <section className="section">
         <div className="site-width candidate-section">
           <div className="candidate-photo">
             <img
-              src={city.url}
-              alt="Coastal landscape in Palawan, Philippines"
+              src={workspace.url}
+              alt="Laptop and documents in a contemporary home workspace"
               className="candidate-image"
               loading="lazy"
             />
             <span className="photo-caption">
-              <MapPin className="size-3 text-primary" /> Talent without borders · Philippines
+              <MapPin className="size-3 text-primary" /> Professional support · Part-time &
+              full-time
             </span>
           </div>
           <div>
             <span className="eyebrow">For remote professionals</span>
-            <h2>
-              Your skills.
-              <br />
-              Your next opportunity.
-            </h2>
+            <h2>Find opportunities to work with UK businesses.</h2>
             <p className="section-copy">
-              Bring your experience. Find a business that values it. Connect with UK businesses
-              looking for talented virtual assistants and remote professionals like you.
+              Share your experience and availability. Where suitable opportunities arise, we may
+              contact you. Registration is not a guarantee of work or an interview.
             </p>
             <p className="mt-5 flex items-center gap-2 text-xs font-semibold">
               <ShieldCheck className="size-4 text-primary" /> Free to register. Always free for
@@ -294,7 +312,7 @@ export function HomePage() {
             </p>
             <Button asChild variant="outline" className="mt-7 h-11">
               <Link to="/register">
-                Register as a virtual assistant <ArrowUpRight />
+                Register as a candidate <ArrowUpRight />
               </Link>
             </Button>
           </div>
@@ -316,6 +334,23 @@ export function HomePage() {
           <FAQList limit={5} />
         </div>
       </section>
+      <section className="section guide-promo">
+        <div className="site-width section-heading">
+          <div>
+            <span className="eyebrow">Plan ahead · Employer resource</span>
+            <h2>A practical guide to hiring remote support for 2027.</h2>
+            <p className="section-copy mt-4">
+              Define the role, assess candidates and prepare a secure, productive working
+              arrangement. A useful guide, not a salary comparison.
+            </p>
+          </div>
+          <Button asChild variant="outline" className="h-12">
+            <Link to="/employer-guide">
+              Read the employer guide <ArrowUpRight />
+            </Link>
+          </Button>
+        </div>
+      </section>
       <FinalCTA />
     </>
   );
@@ -323,7 +358,10 @@ export function HomePage() {
 export function CandidatePage() {
   return (
     <>
-      <PageIntro eyebrow="For virtual assistants" title="Your next remote opportunity starts here.">
+      <PageIntro
+        eyebrow="For virtual assistants"
+        title="Find opportunities to work with UK businesses."
+      >
         Your experience deserves the right opportunity. Connect with UK businesses seeking skilled
         remote support, with no registration or introduction fees.
       </PageIntro>
@@ -331,18 +369,20 @@ export function CandidatePage() {
         <div className="site-width candidate-section">
           <div>
             <span className="eyebrow">Your career. Your choice.</span>
-            <h2>Make your skills go further.</h2>
+            <h2>Professional support. Your next step.</h2>
             <p className="section-copy">
               We introduce suitable opportunities based on your skills and experience. You choose
               whether to pursue them, interview directly and agree your own working arrangements.
             </p>
             <ul className="check-list">
               {[
-                "Free registration and introductions. No candidate fees.",
+                "No registration, application, introduction, work-finding or placement fees.",
                 "You decide which opportunities are right for you.",
                 "The business engages and pays you directly.",
                 "Your profile is private, not a public listing.",
                 "Your information is shared only with appropriate consent.",
+                "Part-time and full-time opportunities, depending on suitability.",
+                "Registration does not guarantee work or an interview.",
               ].map((t) => (
                 <li key={t}>
                   <Check />
@@ -352,7 +392,7 @@ export function CandidatePage() {
             </ul>
             <Button asChild className="h-12">
               <Link to="/register">
-                Register as a virtual assistant <ArrowUpRight />
+                Register as a candidate <ArrowUpRight />
               </Link>
             </Button>
             <p className="mt-4 text-xs text-muted-foreground">
@@ -364,8 +404,8 @@ export function CandidatePage() {
           </div>
           <div className="candidate-photo">
             <img
-              src={city.url}
-              alt="Limestone cliffs and sea in Palawan, Philippines"
+              src={workspace.url}
+              alt="A laptop and planning materials in a home-office workspace"
               className="candidate-image"
             />
             <span className="photo-caption">
@@ -374,6 +414,75 @@ export function CandidatePage() {
           </div>
         </div>
       </section>
+      <section className="section section-soft">
+        <div className="site-width">
+          <span className="eyebrow">Your candidate journey</span>
+          <h2>From your experience to a suitable introduction.</h2>
+          <CandidateSteps />
+          <h2 className="mt-12">Types of professional support</h2>
+          <div className="mt-8">
+            <Roles />
+          </div>
+        </div>
+      </section>
     </>
+  );
+}
+
+export function CandidateSteps() {
+  return (
+    <ol className="candidate-steps">
+      {[
+        "Register your interest for free.",
+        "Provide your skills, experience and availability.",
+        "We review your information.",
+        "Where suitable opportunities arise, we may contact you.",
+        "With appropriate permission, you may be introduced to a UK business.",
+        "Discuss and agree your working arrangement directly with the business.",
+      ].map((t, i) => (
+        <li key={t}>
+          <span className="candidate-step-number">0{i + 1}</span>
+          <p>{t}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+export function LocalSupport() {
+  return (
+    <section className="section section-soft">
+      <div className="site-width local-support">
+        <div>
+          <span className="eyebrow">
+            <MapPin className="size-3" /> South Wales roots. UK-wide reach.
+          </span>
+          <h2>
+            Local recruitment support.
+            <br />
+            Experienced remote professionals.
+          </h2>
+          <p className="section-copy mt-5">
+            Based in Wales, we help local businesses explore practical remote support. Speak with us
+            directly, or arrange an in-person meeting where appropriate.
+          </p>
+          <Button asChild variant="outline" className="mt-6 h-11">
+            <Link to="/contact">
+              Speak with our team <ArrowUpRight />
+            </Link>
+          </Button>
+        </div>
+        <div>
+          <h3 className="text-base font-semibold">Closer to your business.</h3>
+          <p className="section-copy mt-4">
+            Swansea · Neath · Port Talbot · Bridgend · Cardiff · Llanelli · Carmarthen · Newport ·
+            Across South Wales
+          </p>
+          <p className="section-copy mt-5">
+            Outside Wales? We can work with businesses throughout the UK. You and your chosen
+            candidate agree your own contract, hours and payment directly.
+          </p>
+        </div>
+      </div>
+    </section>
   );
 }

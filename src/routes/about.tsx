@@ -3,6 +3,7 @@ import { pageHead } from "@/lib/metadata";
 import { PageIntro } from "@/components/public-content";
 import { FinalCTA } from "@/components/site-shell";
 import { Check } from "lucide-react";
+import { company } from "@/lib/company";
 export const Route = createFileRoute("/about")({
   head: () =>
     pageHead(
@@ -35,6 +36,25 @@ function About() {
               define what they need, source relevant people and review suitability before making
               introductions.
             </p>
+            <h2>Built on practical experience</h2>
+            <p>
+              Remote Employee has been developed from practical experience recruiting, onboarding
+              and training virtual assistants in the Philippines. The founder has recruited and
+              trained more than 50 virtual assistants and managed teams ranging from 5 to 50 people.
+            </p>
+            <p className="mt-4">
+              That experience informs how we understand business requirements, assess skills and
+              communication, and recognise the importance of onboarding and a good working
+              relationship. These figures describe the founder’s experience, not placements made by
+              this platform.
+            </p>
+            <h2>Local support in South Wales</h2>
+            <p>
+              Based in Wales, we initially prioritise businesses across South Wales, including
+              Swansea, Neath, Port Talbot, Bridgend, Cardiff, Llanelli, Carmarthen and Newport. We
+              can speak directly and arrange in-person meetings where appropriate, while working
+              with businesses throughout the UK.
+            </p>
             <h2>Recruitment with a human touch</h2>
             <p>
               Candidate quality, relevant experience and a considered match matter more than an
@@ -61,11 +81,7 @@ function About() {
               ))}
             </ul>
             <h2>Our company</h2>
-            <p>
-              Remote Employee is a trading name of Leadsopedia Limited, company number 13145058.
-              Contact hello@remoteemployee.co.uk. Registered office information is awaiting
-              confirmation.
-            </p>
+            <p>{company.legalStatement} Contact hello@remoteemployee.co.uk.</p>
           </div>
         </div>
       </section>

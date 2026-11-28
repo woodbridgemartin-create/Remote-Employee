@@ -1,4 +1,5 @@
 import { PageIntro } from "./public-content";
+import { company } from "@/lib/company";
 export const legalContent = {
   "privacy-policy": {
     title: "Privacy Policy",
@@ -7,7 +8,7 @@ export const legalContent = {
     sections: [
       [
         "Who we are",
-        "Remote Employee is a trading name of Leadsopedia Limited, company number 13145058. Contact hello@remoteemployee.co.uk for privacy enquiries. Registered office: [to be supplied by the company before publication].",
+        "Remote Employee is a trading name of Leadsopedia Limited, company number 13145058. Contact hello@remoteemployee.co.uk for privacy enquiries. Registered in England and Wales. Registered office: 5 Brayford Square, London, E1 0SG.",
       ],
       [
         "Information we collect",
@@ -71,7 +72,7 @@ export const legalContent = {
     sections: [
       [
         "Operator",
-        "This website is operated by Leadsopedia Limited, trading as Remote Employee, company number 13145058. Registered office: [to be supplied]. Contact hello@remoteemployee.co.uk.",
+        "This website is operated by Leadsopedia Limited, trading as Remote Employee, company number 13145058. Registered in England and Wales. Registered office: 5 Brayford Square, London, E1 0SG. Contact hello@remoteemployee.co.uk.",
       ],
       [
         "The service",
@@ -102,7 +103,7 @@ export const legalContent = {
     sections: [
       [
         "Parties and service",
-        "Remote Employee is a trading name of Leadsopedia Limited (company 13145058). We source, screen and introduce suitable candidates based on the client’s requirements. We do not employ or manage candidates and do not provide payroll or outsourced staffing. Registered office: [to be supplied].",
+        "Remote Employee is a trading name of Leadsopedia Limited (company 13145058). We source, screen and introduce suitable candidates based on the client’s requirements. We do not employ or manage candidates and do not provide payroll or outsourced staffing. Registered in England and Wales. Registered office: 5 Brayford Square, London, E1 0SG.",
       ],
       [
         "Client requirements",
@@ -114,7 +115,7 @@ export const legalContent = {
       ],
       [
         "One-off placement fee",
-        "There is no upfront recruitment enquiry fee. The successful placement fee is £299, payable when a placement is agreed in accordance with the agreed terms. There are no monthly recruitment subscriptions or ongoing staffing management fees. Candidates are not charged. No VAT inclusion or exclusion is stated pending confirmation of the company’s VAT position.",
+        "There is no upfront recruitment enquiry fee. The successful placement fee is £299. The fee trigger, payment timing and method must be agreed in the final client terms before proceeding. There are no monthly recruitment subscriptions or ongoing staffing management fees. Candidates are not charged. No VAT inclusion or exclusion is stated pending confirmation of the company’s VAT position.",
       ],
       [
         "Payment arrangements",
@@ -126,7 +127,7 @@ export const legalContent = {
       ],
       [
         "Regulatory requirements and complaints",
-        "The applicable duties under the Employment Agencies Act 1973 and Conduct of Employment Agencies and Employment Businesses Regulations 2003 must be reviewed for the service before launch. Send complaints or questions to hello@remoteemployee.co.uk. No candidate suitability, outcome or uninterrupted service is guaranteed.",
+        "The Fair Work Agency has been contacted for clarification of this direct-introduction model, including introductions involving candidates in the Philippines; its response is pending. Applicable duties under the Employment Agencies Act 1973 and Conduct of Employment Agencies and Employment Businesses Regulations 2003 must be reviewed before launch. No exemption or licence/registration conclusion is asserted. Send complaints or questions to hello@remoteemployee.co.uk. No candidate suitability, outcome or uninterrupted service is guaranteed.",
       ],
       [
         "Final agreement",
@@ -140,7 +141,7 @@ export const legalContent = {
     sections: [
       [
         "Free candidate service",
-        "Registration is free. Candidates are not charged for introductions or placements. Remote Employee is a recruitment and introduction business, not the candidate’s employer or staffing manager.",
+        "Registration, applications, introductions, work-finding and placements are free for candidates. Remote Employee is a recruitment and introduction business, not the candidate’s employer or staffing manager.",
       ],
       [
         "Your profile",
@@ -164,7 +165,7 @@ export const legalContent = {
       ],
       [
         "Review before launch",
-        "These terms require qualified legal review, including any applicable recruitment-regulation duties. Final operator address, dispute, liability and governing-law provisions must be supplied before publication.",
+        "These terms require qualified legal review, including any applicable recruitment-regulation duties. Final dispute, liability and governing-law provisions must be supplied before publication.",
       ],
     ],
   },
@@ -232,7 +233,7 @@ export const legalContent = {
     sections: [
       [
         "Data enquiries",
-        "The proposed controller is Leadsopedia Limited, trading as Remote Employee, company number 13145058. Email hello@remoteemployee.co.uk for data protection enquiries and rights requests. Registered office: [to be supplied].",
+        "The proposed controller is Leadsopedia Limited, trading as Remote Employee, company number 13145058. Email hello@remoteemployee.co.uk for data protection enquiries and rights requests. Registered in England and Wales. Registered office: 5 Brayford Square, London, E1 0SG.",
       ],
       [
         "Access and safeguards",
@@ -266,8 +267,8 @@ export function LegalPage({ kind }: { kind: LegalKey }) {
           <div className="prose-content">
             <div className="setup-notice">
               <strong>Draft — not final legal advice.</strong> This document requires legal review
-              and completion before the website goes live. Registered office, retention periods and
-              applicable operational details have not yet been confirmed.
+              and completion before the website goes live. Retention periods, applicable operational
+              details and final terms still require approval.
             </div>
             {content.sections.map(([title, body]) => (
               <section key={title}>
@@ -279,7 +280,7 @@ export function LegalPage({ kind }: { kind: LegalKey }) {
             <p>
               <a href="mailto:hello@remoteemployee.co.uk">hello@remoteemployee.co.uk</a>
               <br />
-              Remote Employee · Leadsopedia Limited · Company number 13145058
+              {company.legalStatement}
             </p>
           </div>
         </div>

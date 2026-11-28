@@ -1,16 +1,12 @@
-# Day One
+# Website improvement and completion
 
-- [ ] Connect company-owned Supabase through Settings (user action); do not enable Lovable Cloud
-- [ ] Public design system, navigation and all public pages
-- [ ] Business enquiry validation and secure storage — waiting for company-owned Supabase connection
-- [ ] Candidate registration/authentication and private profile structure — waiting for backend connection
-- [ ] Secure administrator foundation and recruitment schema — waiting for backend connection
-- [ ] Verify pages, pricing rules and mobile navigation
-
-# Day Two
-
-- [ ] Complete candidate profile editing and private CV management
-- [ ] Complete admin candidate/enquiry management
-- [ ] Recruitment pipeline and £299 placement fee tracking
-- [ ] End-to-end permissions, authentication and submission testing
-- [ ] Legal review, email setup, SEO and company-owned deployment configuration
+- [ ] Refine existing public pages, professional imagery and South Wales positioning
+- [ ] Update registered company details, legal drafts and neutral fee wording
+- [ ] Expand business enquiry and candidate forms with specific consent
+- [ ] Create useful 2027 employer web guide and downloadable PDF (no candidate pay rates)
+- [ ] Remove admin promotion from public navigation and verify routes/mobile/forms
+- [ ] Connect company-owned Supabase through Settings → General → External Supabase (user action)
+- [ ] Live enquiries/contact submissions, secure candidate accounts and private CVs — blocked by company-owned connection
+- [ ] Private administrator candidate/enquiry/intro management — blocked by company-owned connection
+- [ ] Owner email notifications — blocked by connected submission storage and verified email service
+- [ ] Final client fee trigger/payment terms, legal review, retention/transfer policies and pending regulatory clarification — owner/legal approval

@@ -3,6 +3,8 @@ import { pageHead } from "@/lib/metadata";
 import { PageIntro } from "@/components/public-content";
 import { Button } from "@/components/ui/button";
 import { Link } from "@tanstack/react-router";
+import { ContactForm } from "@/components/recruitment-forms";
+import { company } from "@/lib/company";
 import { Mail, ArrowUpRight } from "lucide-react";
 export const Route = createFileRoute("/contact")({
   head: () =>
@@ -32,13 +34,7 @@ function Contact() {
             >
               hello@remoteemployee.co.uk
             </a>
-            <p className="section-copy mt-6">
-              Remote Employee is a trading name of Leadsopedia Limited.
-              <br />
-              Company number: 13145058.
-              <br />
-              Registered office: awaiting company confirmation.
-            </p>
+            <p className="section-copy mt-6">{company.legalStatement}</p>
           </div>
           <div className="prose-content">
             <h2 className="mt-0">Looking for a remote employee?</h2>
@@ -61,6 +57,13 @@ function Contact() {
                 Candidate registration <ArrowUpRight />
               </Link>
             </Button>
+            <h2>Local conversations in South Wales</h2>
+            <p>
+              Remote Employee is based in South Wales. We can speak with local businesses directly
+              and arrange an in-person meeting where appropriate. We also work with businesses
+              throughout the UK. Our registered office in London is not a claimed South Wales
+              meeting location.
+            </p>
             <h2>Privacy, account deletion or complaints</h2>
             <p>
               Email our team and describe your request. For account deletion, contact us from the
@@ -68,6 +71,11 @@ function Contact() {
               unnecessary sensitive documents.
             </p>
           </div>
+        </div>
+      </section>
+      <section className="section section-soft">
+        <div className="site-width max-w-3xl">
+          <ContactForm />
         </div>
       </section>
     </>

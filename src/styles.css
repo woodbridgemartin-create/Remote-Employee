@@ -256,7 +256,7 @@
 }
 .role-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 .role-card {
@@ -806,5 +806,258 @@
   }
   .candidate-section .candidate-photo {
     order: 2;
+  }
+}
+
+/* Professional imagery and local-service layouts */
+:root {
+  --hero-veil: oklch(1 0 0 / 0.94);
+  --hero-veil-edge: oklch(1 0 0 / 0.6);
+}
+.professional-hero {
+  position: relative;
+  isolation: isolate;
+  padding-top: 57px;
+  background: var(--background);
+}
+.hero-background {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  z-index: -2;
+}
+.professional-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--hero-veil), var(--hero-veil-edge), var(--hero-veil));
+}
+.professional-hero h1 {
+  max-width: 930px;
+  font-size: 62px;
+  margin-top: 21px;
+}
+.professional-hero .hero-copy {
+  color: var(--foreground);
+  max-width: 645px;
+}
+.professional-hero .hero-proof {
+  background: var(--background);
+  margin-top: 39px;
+}
+.local-support {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.candidate-steps {
+  list-style: none;
+  padding: 0;
+  margin: 35px 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px 35px;
+}
+.candidate-steps li {
+  display: flex;
+  gap: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+.candidate-step-number {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+.candidate-steps p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+.footer-bottom > span:first-child {
+  max-width: 760px;
+  line-height: 1.9;
+}
+.role-card h3 {
+  align-items: flex-start;
+  line-height: 1.6;
+}
+.role-card h3 svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.field {
+  min-width: 0;
+}
+.field input {
+  min-width: 0;
+}
+.field select {
+  min-width: 0;
+}
+.form-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.form-choice label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.form-choice label:has(input:checked) {
+  border-color: var(--primary);
+  background: var(--accent);
+}
+.privacy-hint {
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--muted-foreground);
+}
+.guide-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 75px;
+}
+.guide-toc {
+  position: sticky;
+  top: 25px;
+  align-self: start;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+.guide-toc a {
+  display: block;
+  font-size: 12px;
+  color: var(--muted-foreground);
+  padding: 9px 0;
+  line-height: 1.6;
+}
+.guide-toc a:hover {
+  color: var(--primary);
+}
+.guide-chapter {
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 35px;
+  scroll-margin-top: 25px;
+}
+.guide-chapter h2 {
+  margin-top: 12px;
+  font-size: 28px;
+}
+.guide-chapter li {
+  margin-bottom: 11px;
+}
+.guide-action {
+  border-left: 3px solid var(--primary);
+  background: var(--secondary);
+  padding: 18px 21px;
+  margin-top: 22px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.guide-download {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  align-items: center;
+  margin-top: 25px;
+}
+@media (min-width: 768px) and (max-width: 1100px) {
+  .professional-hero h1 {
+    font-size: 48px;
+  }
+  .professional-hero {
+    padding-top: 38px;
+  }
+  .professional-hero .hero-proof {
+    gap: 15px;
+  }
+  .proof-item {
+    font-size: 10px;
+    gap: 8px;
+    padding-inline: 12px;
+  }
+  .mobile-nav {
+    top: 92px;
+  }
+  .guide-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 35px;
+  }
+}
+@media (max-width: 767px) {
+  .professional-hero h1 {
+    font-size: 36px;
+    max-width: 510px;
+  }
+  .professional-hero {
+    padding-top: 31px;
+  }
+  .professional-hero .hero-copy {
+    font-size: 13px;
+  }
+  .professional-hero .hero-proof {
+    margin-top: 27px;
+  }
+  .professional-hero .hero-actions {
+    margin-top: 21px;
+  }
+  .local-support,
+  .guide-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .candidate-steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 17px;
+  }
+  .guide-toc {
+    position: static;
+  }
+  .guide-chapter h2 {
+    font-size: 25px;
+  }
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+  .role-card {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 0 16px;
+  }
+  .role-card .role-icon {
+    grid-row: 1/3;
+    margin: 0;
+  }
+  .role-card p {
+    grid-column: 2;
+  }
+  .role-card h3 {
+    font-size: 14px;
+  }
+  .guide-promo .section-heading {
+    display: grid;
+    gap: 25px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
   }
 }

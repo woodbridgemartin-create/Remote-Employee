@@ -2,11 +2,12 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X, Globe2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { company } from "@/lib/company";
 const navigation = [
   { to: "/for-businesses", label: "For businesses" },
   { to: "/for-virtual-assistants", label: "For virtual assistants" },
   { to: "/how-it-works", label: "How it works" },
-  { to: "/about", label: "About us" },
+  { to: "/employer-guide", label: "Employer guide" },
 ] as const;
 export function Brand() {
   return (
@@ -42,7 +43,7 @@ export function SiteHeader() {
           </Link>
           <Button asChild className="h-10 px-5 text-xs">
             <Link to="/for-businesses">
-              Find your employee <ArrowUpRight />
+              Find remote support <ArrowUpRight />
             </Link>
           </Button>
         </div>
@@ -69,7 +70,7 @@ export function SiteHeader() {
           </Link>
           <Button asChild>
             <Link to="/for-businesses" onClick={() => setOpen(false)}>
-              Find your employee <ArrowUpRight />
+              Find remote support <ArrowUpRight />
             </Link>
           </Button>
         </nav>
@@ -82,12 +83,12 @@ export function FinalCTA() {
     <section className="final-cta">
       <div className="site-width final-cta-inner">
         <div>
-          <h2>Good people make all the difference.</h2>
-          <p>Tell us who you’re looking for. We’ll take it from there.</p>
+          <h2>Tell us what support you need.</h2>
+          <p>Part-time or full-time. Human-led introductions. A one-off £299 placement fee.</p>
         </div>
         <Button asChild className="h-12 px-6">
           <Link to="/for-businesses">
-            Find your remote employee <ArrowUpRight />
+            Find remote support <ArrowUpRight />
           </Link>
         </Button>
       </div>
@@ -103,7 +104,7 @@ export function SiteFooter() {
             <Brand />
             <p>
               Connecting UK businesses with experienced remote professionals in the Philippines.
-              People first. Recruitment made simpler.
+              Based in South Wales. Working with businesses across the UK.
             </p>
             <a
               className="mt-4 inline-flex text-xs text-primary"
@@ -120,6 +121,7 @@ export function SiteFooter() {
             <Link to="/about">About us</Link>
             <Link to="/faq">FAQs</Link>
             <Link to="/contact">Contact us</Link>
+            <Link to="/employer-guide">Employer guide · 2027</Link>
           </div>
           <div className="footer-col">
             <h3>Legal</h3>
@@ -142,16 +144,14 @@ export function SiteFooter() {
             <Link to="/equal-opportunities">Equal opportunities</Link>
             <Link to="/candidate-screening">Candidate screening</Link>
             <Link to="/data-protection">Data protection</Link>
-            <Link to="/admin">Administrator access</Link>
           </div>
         </div>
         <div className="footer-bottom">
           <span>
-            © {new Date().getUTCFullYear()} Remote Employee. A trading name of Leadsopedia Limited.
-            Company no. 13145058.
+            © {new Date().getUTCFullYear()} {company.legalStatement}
           </span>
           <span className="flex items-center gap-2">
-            <Globe2 className="size-3" /> United Kingdom · Philippines
+            <Globe2 className="size-3" /> South Wales · Across the UK
           </span>
         </div>
       </div>
